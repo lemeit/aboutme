@@ -31,4 +31,4 @@ Donde:
 - [[luz]] — Estímulo del efecto
 - [[foton]] — Interpretación cuántica
 - [[fisica-cuantica]] — Evidencia de la naturaleza cuántica
-- [[energia]] — Conservación de la energía
+- [[concepto-de-energia|energía]] — Conservación de la energía

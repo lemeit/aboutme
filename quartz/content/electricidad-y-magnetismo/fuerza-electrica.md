@@ -70,4 +70,4 @@ Se repelen con 3,6 N cada una.
 
 - **Necesitás antes:** [[carga-electrica]] · [[ley-de-coulomb]]
 - **Esto te habilita:** [[campo-electrico]] · [[potencial-electrico]]
-- **Se aplica en:** [[corriente-electrica]] · [[energia]]
+- **Se aplica en:** [[corriente-electrica]] · [[concepto-de-energia|energía]]

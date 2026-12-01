@@ -9,7 +9,7 @@ tags:
 
 # Trabajo
 
-El **trabajo** es la transferencia de [[energia]] que ocurre cuando una [[fuerza]] desplaza un cuerpo.
+El **trabajo** es la transferencia de [[concepto-de-energia|energía]] que ocurre cuando una [[fuerza]] desplaza un cuerpo.
 
 ## Fórmula
 
@@ -31,7 +31,7 @@ Julio (J) = N·m = kg·m²/s²
 
 - [[fuerza]] — Realiza el trabajo
 - [[desplazamiento]] — Sobre el que se realiza
-- [[energia]] — El trabajo transfiere energía
+- [[concepto-de-energia|energía]] — El trabajo transfiere energía
 - [[potencia]] — Trabajo en el tiempo: $P = W/\Delta t$
 - [[energia-cinetica]] — Teorema del trabajo-energía: $W = \Delta E_c$
 - [[rozamiento]] — Realiza trabajo negativo, disipa energía

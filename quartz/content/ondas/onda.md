@@ -8,7 +8,7 @@ tags:
 
 # Onda
 
-Propagación de una perturbación que transporta [[energia]] sin transportar materia.
+Propagación de una perturbación que transporta [[concepto-de-energia|energía]] sin transportar materia.
 
 ## Elementos
 
@@ -29,7 +29,7 @@ $$v = \lambda f = \frac{\lambda}{T}$$
 
 ## Relacionado con
 
-- [[energia]] — Las ondas transportan energía
+- [[concepto-de-energia|energía]] — Las ondas transportan energía
 - [[sonido]] — Onda mecánica longitudinal
 - [[luz]] — Onda electromagnética transversal
 - [[interferencia]] — Superposición de ondas

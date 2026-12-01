@@ -372,7 +372,7 @@ El [portal Lemeit](https://lemeit.ar/) presenta los proyectos; sus fichas docent
 | Calidad del Agua · WQ | https://app.lemeit.ar/wq/ | https://wiki.lemeit.ar/red-ambiental/03-agua-saladillo/ |
 | Eureka AI | https://tutor.lemeit.ar/presentacion/ | https://wiki.lemeit.ar/eureka-tutor/ |
 | TeX | https://tex.lemeit.ar/ | https://wiki.lemeit.ar/tex/ |
-| ΣIM · Simulación de procesos | https://sim.lemeit.ar/ | https://wiki.lemeit.ar/sim/ |
+| SimProX · Simulación de procesos | https://sim.lemeit.ar/ | https://wiki.lemeit.ar/sim/ |
 | Bestiario · Seres Térmicos | https://profe.lemeit.ar/projects/simus/bestiario/ | https://github.com/lemeit/simus |
 
-TeX y ΣIM son aplicaciones independientes con repositorios propios (`lemeit/lemeit-tex`, privado, y `lemeit/lemeit-sim`, público). No se editan ni se publican desde la antigua copia `apps/tex/` ni desde los HTML de Bestiario. TeX compila documentos en el navegador; ΣIM calcula mediante un motor DWSIM externo. Bestiario es otro recorrido de simulaciones físicas y relato. Las identidades de las aplicaciones se conservan; las fichas y la portada comparten su propio estilo.
+TeX y SimProX son aplicaciones independientes con repositorios propios (`lemeit/lemeit-tex`, privado, y `lemeit/lemeit-sim`, público). No se editan ni se publican desde la antigua copia `apps/tex/` ni desde los HTML de Bestiario. TeX compila documentos en el navegador; SimProX calcula mediante un motor DWSIM externo. Bestiario es otro recorrido de simulaciones físicas y relato. Las identidades de las aplicaciones se conservan; las fichas y la portada comparten su propio estilo.

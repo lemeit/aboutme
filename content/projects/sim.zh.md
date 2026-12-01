@@ -1,18 +1,18 @@
 +++
-title = "ΣIM · 过程模拟"
+title = "SimProX · 过程模拟"
 description = "使用 DWSIM 引擎的教育过程模拟器，提供西班牙语网页界面。"
 summary = "使用 DWSIM 引擎的教育过程模拟器，提供西班牙语网页界面。"
 date = "2026-11-12"
-lastmod = "2026-11-12"
+lastmod = "2026-11-30"
 weight = 18
 draft = false
 +++
 
-<img src="/images/logos/sim.svg" alt="ΣIM · Simulación de procesos" width="280">
+<img src="/images/logos/sim.svg" alt="SimProX · Simulación de procesos" width="280">
 
-[**打开 ΣIM**](https://sim.lemeit.ar/) · [示例](https://sim.lemeit.ar/ejemplos.html) · [英文文档](https://wiki.lemeit.ar/en/sim/)
+[**打开 SimProX**](https://sim.lemeit.ar/) · [示例](https://sim.lemeit.ar/ejemplos.html) · [英文文档](https://wiki.lemeit.ar/en/sim/)
 
-ΣIM 是一个用于教学的过程模拟项目，可连接设备和物流，设置条件，并使用 DWSIM 研究物料与能量衡算。项目仍在开发中，不提供 DWSIM 桌面编辑器的全部功能。
+SimProX 是一个用于教学的过程模拟项目，可连接设备和物流，设置条件，并使用 DWSIM 研究物料与能量衡算。项目仍在开发中，不提供 DWSIM 桌面编辑器的全部功能。
 
 ## 功能与范围
 
@@ -24,7 +24,7 @@ draft = false
 
 ## 名称与链接
 
-名称 **ΣIM** 由希腊大写字母 sigma 与拉丁字母 I、M 组成。本项目与 [Bestiario · Seres Térmicos](/zh/projects/simus/bestiario/) 的物理模型互动故事不同。
+项目名称为 **SimProX**，标志采用希腊大写字母 sigma，副标题为西班牙语 «Simulación de procesos»。本项目与 [Bestiario · Seres Térmicos](/zh/projects/simus/bestiario/) 的物理模型互动故事不同。
 
 - [模拟器](https://sim.lemeit.ar/)。
 - [示例指南](https://sim.lemeit.ar/ejemplos.html)。

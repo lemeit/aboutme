@@ -1,18 +1,18 @@
 +++
-title = "ΣIM · Simulación de procesos"
+title = "SimProX · Simulación de procesos"
 description = "Simulador educativo de procesos con interfaz web en español y motor DWSIM."
 summary = "Simulador educativo de procesos con interfaz web en español y motor DWSIM."
 date = "2026-11-12"
-lastmod = "2026-11-12"
+lastmod = "2026-11-30"
 weight = 18
 draft = false
 +++
 
-<img src="/images/logos/sim.svg" alt="ΣIM · Simulación de procesos" width="280">
+<img src="/images/logos/sim.svg" alt="SimProX · Simulación de procesos" width="280">
 
-[**Abrir ΣIM**](https://sim.lemeit.ar/) · [Ejemplos](https://sim.lemeit.ar/ejemplos.html) · [Documentación](https://wiki.lemeit.ar/sim/)
+[**Abrir SimProX**](https://sim.lemeit.ar/) · [Ejemplos](https://sim.lemeit.ar/ejemplos.html) · [Documentación](https://wiki.lemeit.ar/sim/)
 
-ΣIM es un simulador de procesos con fines pedagógicos. Permite conectar equipos y corrientes, definir condiciones y estudiar balances de materia y energía mediante el motor DWSIM. Es un proyecto en desarrollo; su interfaz web no reproduce todas las funciones del editor de DWSIM.
+SimProX es un simulador de procesos con fines pedagógicos. Permite conectar equipos y corrientes, definir condiciones y estudiar balances de materia y energía mediante el motor DWSIM. Es un proyecto en desarrollo; su interfaz web no reproduce todas las funciones del editor de DWSIM.
 
 ## Qué permite explorar
 
@@ -29,7 +29,7 @@ El alcance actual es de régimen estacionario, sin recirculaciones. Los ejemplos
 
 ## Identidad y otros proyectos
 
-La marca propia es **ΣIM** —sigma griega mayúscula, I y M latinas— y su bajada es «Simulación de procesos». El dominio y el repositorio conservan `sim`. La portada de Lemeit lo representa con un croquis de equipos y corrientes; ese dibujo no es un flowsheet validado.
+La marca es **SimProX**, con una sigma griega en el logotipo y la bajada «Simulación de procesos». El portal conserva el dominio sim.lemeit.ar y el repositorio se llama `lemeit-sim`. La portada de Lemeit lo representa con un croquis de equipos y corrientes; ese dibujo no es un flowsheet validado.
 
 Es un proyecto distinto de [Bestiario · Seres Térmicos](/projects/simus/bestiario/), el relato interactivo de modelos físicos.
 
@@ -41,4 +41,4 @@ Es un proyecto distinto de [Bestiario · Seres Térmicos](/projects/simus/bestia
 - [Wiki](https://wiki.lemeit.ar/sim/).
 - [Código y documentación técnica](https://github.com/lemeit/lemeit-sim).
 
-ΣIM utiliza DWSIM y conserva las atribuciones y licencias de sus componentes. El repositorio declara GPL-3.0-or-later; las condiciones completas están en su archivo LICENSE.
+SimProX utiliza DWSIM y conserva las atribuciones y licencias de sus componentes. El repositorio declara GPL-3.0-or-later; las condiciones completas están en su archivo LICENSE.

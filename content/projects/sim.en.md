@@ -1,18 +1,18 @@
 +++
-title = "ΣIM · Process simulation"
+title = "SimProX · Process simulation"
 description = "Educational process simulator with a Spanish-language web interface and the DWSIM engine."
 summary = "Educational process simulator with a Spanish-language web interface and the DWSIM engine."
 date = "2026-11-12"
-lastmod = "2026-11-12"
+lastmod = "2026-11-30"
 weight = 18
 draft = false
 +++
 
-<img src="/images/logos/sim.svg" alt="ΣIM · Simulación de procesos" width="280">
+<img src="/images/logos/sim.svg" alt="SimProX · Simulación de procesos" width="280">
 
-[**Open ΣIM**](https://sim.lemeit.ar/) · [Examples](https://sim.lemeit.ar/ejemplos.html) · [Documentation](https://wiki.lemeit.ar/en/sim/)
+[**Open SimProX**](https://sim.lemeit.ar/) · [Examples](https://sim.lemeit.ar/ejemplos.html) · [Documentation](https://wiki.lemeit.ar/en/sim/)
 
-ΣIM is an educational process simulator. It connects equipment and streams, defines operating conditions and explores mass and energy balances using DWSIM. It is under development and does not reproduce the full DWSIM desktop editor.
+SimProX is an educational process simulator. It connects equipment and streams, defines operating conditions and explores mass and energy balances using DWSIM. It is under development and does not reproduce the full DWSIM desktop editor.
 
 ## Scope
 
@@ -24,7 +24,7 @@ The current scope is steady-state operation without recycle loops. Examples are 
 
 ## Identity and links
 
-The name is **ΣIM**: Greek capital sigma followed by Latin I and M. Its subtitle is «Simulación de procesos». It is separate from [Bestiary · Thermal Beings](/en/projects/simus/bestiario/).
+The project is called **SimProX**. Its logo uses a Greek capital sigma and the Spanish tagline «Simulación de procesos». It is separate from [Bestiary · Thermal Beings](/en/projects/simus/bestiario/).
 
 - [Simulator](https://sim.lemeit.ar/).
 - [Guided cases](https://sim.lemeit.ar/ejemplos.html).
@@ -32,4 +32,4 @@ The name is **ΣIM**: Greek capital sigma followed by Latin I and M. Its subtitl
 - [Wiki](https://wiki.lemeit.ar/en/sim/).
 - [Source and technical documentation](https://github.com/lemeit/lemeit-sim).
 
-ΣIM uses DWSIM and retains component attribution and licensing. The repository declares GPL-3.0-or-later; see its LICENSE for the full terms.
+SimProX uses DWSIM and retains component attribution and licensing. The repository declares GPL-3.0-or-later; see its LICENSE for the full terms.

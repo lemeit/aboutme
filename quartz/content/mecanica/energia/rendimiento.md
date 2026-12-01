@@ -25,7 +25,7 @@ $$\eta = \frac{E_{\text{útil}}}{E_{\text{total}}} = \frac{P_{\text{útil}}}{P_{
 
 - [[potencia]] — Potencia útil vs total
 - [[trabajo]] — Trabajo útil vs total
-- [[energia]] — Energía útil vs total
+- [[concepto-de-energia|energía]] — Energía útil vs total
 - [[rozamiento]] — Principal causa de pérdidas
 - [[segunda-ley-termodinamica]] — Límite teórico del rendimiento
 

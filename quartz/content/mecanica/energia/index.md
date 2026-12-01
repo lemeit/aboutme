@@ -3,6 +3,8 @@ title: "Energía"
 description: "Trabajo, energía cinética y potencial, conservación de la energía mecánica y potencia."
 ---
 
+- [[concepto-de-energia|Concepto de energía]]
+
 ## Trabajo
 
 - [[trabajo|Trabajo]] — $W = Fd\cos\theta$

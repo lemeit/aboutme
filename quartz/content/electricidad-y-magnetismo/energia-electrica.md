@@ -57,4 +57,4 @@ Confundir potencia con energía. La potencia es la rapidez de consumo; la energ�
 
 - **Necesitás antes:** [[potencia-electrica]]
 - **Esto te habilita:** efecto joule
-- **Se aplica en:** [[circuitos]] · [[energia]]
+- **Se aplica en:** [[circuitos]] · [[concepto-de-energia|energía]]

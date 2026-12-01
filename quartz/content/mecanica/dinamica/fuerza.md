@@ -39,5 +39,5 @@ $$\vec{F} = m \vec{a}$$
 - [[masa]] — Resistencia a la aceleración
 - [[trabajo]] — $W = \vec{F} \cdot \Delta \vec{r}$
 - [[momentum-lineal]] — $\vec{F} = \frac{d\vec{p}}{dt}$
-- [[energia]] — La fuerza puede transferir energía
+- [[concepto-de-energia|energía]] — La fuerza puede transferir energía
 - [[torque]] — Momento de fuerza

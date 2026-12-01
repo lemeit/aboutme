@@ -28,7 +28,7 @@ tags:
 | [[velocidad]] | metro por segundo | m/s | m·s⁻¹ |
 | [[aceleracion]] | metro por segundo² | m/s² | m·s⁻² |
 | [[fuerza]] | newton | N | kg·m·s⁻² |
-| [[energia]] / [[trabajo]] | julio | J | kg·m²·s⁻² |
+| [[concepto-de-energia|energía]] / [[trabajo]] | julio | J | kg·m²·s⁻² |
 | [[potencia]] | watt | W | kg·m²·s⁻³ |
 | [[presion]] | pascal | Pa | kg·m⁻¹·s⁻² |
 | [[carga-electrica]] | coulomb | C | A·s |

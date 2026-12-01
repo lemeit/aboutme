@@ -8,7 +8,7 @@ tags:
 
 # Calor
 
-El **calor** es la transferencia de [[energia]] entre dos sistemas debido a una diferencia de [[temperatura]].
+El **calor** es la transferencia de [[concepto-de-energia|energía]] entre dos sistemas debido a una diferencia de [[temperatura]].
 
 ## Unidad
 

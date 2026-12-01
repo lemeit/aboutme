@@ -9,7 +9,7 @@ tags:
 
 # Potencia
 
-La **potencia** es la rapidez con la que se transfiere [[energia]] o se realiza [[trabajo]].
+La **potencia** es la rapidez con la que se transfiere [[concepto-de-energia|energía]] o se realiza [[trabajo]].
 
 ## Fórmulas
 
@@ -32,7 +32,7 @@ Watt (W) = J/s = kg·m²/s³
 ## Relacionado con
 
 - [[trabajo]] — Potencia = trabajo / tiempo
-- [[energia]] — Potencia = energía / tiempo
+- [[concepto-de-energia|energía]] — Potencia = energía / tiempo
 - [[fuerza]] — $P = Fv$
 - [[velocidad]] — $P = Fv$
 - [[rendimiento]] — Potencia útil / potencia total

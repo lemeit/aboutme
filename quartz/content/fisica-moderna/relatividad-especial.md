@@ -25,6 +25,6 @@ Teoría de Einstein (1905) sobre la física en [[sistema-de-referencia|sistemas 
 
 - [[sistema-de-referencia]] — Sistemas inerciales
 - [[velocidad]] — Límite: la velocidad de la luz
-- [[energia]] — Equivalencia con la masa
+- [[concepto-de-energia|energía]] — Equivalencia con la masa
 - [[momentum-lineal]] — También se modifica a altas velocidades
 - [[fisica-cuantica]] — Otra teoría revolucionaria del siglo XX

@@ -28,4 +28,4 @@ Una magnitud **escalar** se describe solo con un número y una unidad. No tiene 
 | [[masa]] | [[velocidad]] |
 | [[temperatura]] | [[fuerza]] |
 | [[tiempo]] | [[aceleracion]] |
-| [[energia]] | [[momentum-lineal]] |
+| [[concepto-de-energia|energía]] | [[momentum-lineal]] |

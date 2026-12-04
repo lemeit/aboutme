@@ -3,7 +3,7 @@ title = "SimProX · Simulación de procesos"
 description = "Simulador educativo de procesos con interfaz web en español y motor DWSIM."
 summary = "Simulador educativo de procesos con interfaz web en español y motor DWSIM."
 date = "2026-11-12"
-lastmod = "2026-11-30"
+lastmod = "2026-12-04"
 weight = 18
 draft = false
 +++
@@ -25,7 +25,7 @@ SimProX es un simulador de procesos con fines pedagógicos. Permite conectar equ
 
 El navegador presenta el diagrama y los resultados; el cálculo lo realiza un motor DWSIM externo. Se conserva la selección manual de motores Windows o Debian. Para obtener resultados se necesita un motor disponible: abrir el editor o consultar su catálogo no equivale a ejecutar una simulación.
 
-El alcance actual es de régimen estacionario, sin recirculaciones. Los ejemplos son resultados de modelos calculados, no mediciones experimentales ni una validación física independiente.
+El alcance incluye el régimen estacionario, con recirculaciones en validación (ejemplos 17 a 19), y un tanque dinámico con dos válvulas (ejemplo 20). Hay 20 ejemplos guiados y una edición de escritorio (Desktop) en desarrollo, además de la versión web. Los ejemplos son resultados de modelos calculados, no mediciones experimentales ni una validación física independiente.
 
 ## Identidad y otros proyectos
 

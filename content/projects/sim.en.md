@@ -3,7 +3,7 @@ title = "SimProX · Process simulation"
 description = "Educational process simulator with a Spanish-language web interface and the DWSIM engine."
 summary = "Educational process simulator with a Spanish-language web interface and the DWSIM engine."
 date = "2026-11-12"
-lastmod = "2026-11-30"
+lastmod = "2026-12-04"
 weight = 18
 draft = false
 +++
@@ -20,7 +20,7 @@ Material and energy streams, mixers, splitters, heaters, coolers, multicomponent
 
 The browser displays the flowsheet and results; an external DWSIM engine performs calculations. Windows or Debian engines are selected manually. A reachable engine is needed to calculate: opening the editor or browsing its catalogue does not mean a simulation has run.
 
-The current scope is steady-state operation without recycle loops. Examples are calculated model results, not experimental measurements or independent physical validation. The application interface and case guides are in Spanish.
+The scope covers steady-state operation, with recycle loops under validation (examples 17 to 19) and a dynamic tank with two valves (example 20). There are 20 guided examples and a desktop edition (Desktop) in development, alongside the web version. Examples are calculated model results, not experimental measurements or independent physical validation. The application interface and case guides are in Spanish.
 
 ## Identity and links
 

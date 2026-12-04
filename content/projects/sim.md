@@ -23,7 +23,7 @@ SimProX es un simulador de procesos con fines pedagógicos. Permite conectar equ
 
 ## Cómo funciona
 
-El navegador presenta el diagrama y los resultados; el cálculo lo realiza un motor DWSIM externo. Se conserva la selección manual de motores Windows o Debian. Para obtener resultados se necesita un motor disponible: abrir el editor o consultar su catálogo no equivale a ejecutar una simulación.
+El navegador presenta el diagrama y los resultados; el cálculo lo realiza un motor DWSIM externo. En modo automático se elige un motor Windows o Debian y, si ninguno responde, un motor de respaldo en la nube; la administración también puede fijar uno. Para obtener resultados se necesita un motor disponible: abrir el editor o consultar su catálogo no equivale a ejecutar una simulación.
 
 El alcance incluye el régimen estacionario, con recirculaciones en validación (ejemplos 17 a 19), y un tanque dinámico con dos válvulas (ejemplo 20). Hay 20 ejemplos guiados y una edición de escritorio (Desktop) en desarrollo, además de la versión web. Los ejemplos son resultados de modelos calculados, no mediciones experimentales ni una validación física independiente.
 
